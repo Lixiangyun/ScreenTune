@@ -1,0 +1,13 @@
+# Local settings and build output
+profiles.json
+ScreenTune.exe
+*.pdb
+*.user
+*.suo
+*.tmp
+ScreenTune.ps1
+启动屏幕调色工具.cmd
+
+# IDE folders
+.vs/
+.vscode/
